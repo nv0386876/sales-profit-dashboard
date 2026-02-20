@@ -1,0 +1,301 @@
+Order_ID,Date,Product,Region,Cost_Price,Quantity_Sold,Discount (%),Payment_Mode,Category,Selling_Price
+1001,2024-01-01,Smart Watch,South,4622,16,13,Cash,Accessories,12301
+1002,2024-01-02,Camera,South,1236,2,29,Cash,Electronics,4742
+1003,2024-01-03,Laptop,North,27372,13,14,UPI,Electronics,32438
+1004,2024-01-04,Headphones,West,37729,6,18,Cash,Accessories,43346
+1005,2024-01-05,Headphones,North,18855,7,4,Cash,Accessories,22543
+1006,2024-01-06,Headphones,North,11965,2,28,UPI,Accessories,16887
+1007,2024-01-07,Mobile,West,14249,11,1,Cash,Electronics,19740
+1008,2024-01-08,Headphones,East,41657,7,17,UPI,Accessories,48954
+1009,2024-01-09,Camera,South,46485,7,17,Cash,Electronics,55751
+1010,2024-01-10,Tablet,East,34939,7,23,Debit Card,Electronics,42377
+1011,2024-01-11,Smart Watch,South,33874,7,25,Debit Card,Accessories,35201
+1012,2024-01-12,Speaker,East,19004,12,16,Cash,Accessories,26491
+1013,2024-01-13,Laptop,North,45802,19,9,Debit Card,Electronics,48484
+1014,2024-01-14,Laptop,East,16335,19,26,Debit Card,Electronics,23713
+1015,2024-01-15,Smart Watch,North,8288,19,16,Debit Card,Accessories,9880
+1016,2024-01-16,Tablet,South,39514,3,2,UPI,Electronics,43381
+1017,2024-01-17,Mobile,South,24904,13,15,Debit Card,Electronics,26158
+1018,2024-01-18,Speaker,South,27451,10,17,Credit Card,Accessories,35384
+1019,2024-01-19,Speaker,North,25671,9,20,UPI,Accessories,35624
+1020,2024-01-20,Laptop,West,38611,6,6,Credit Card,Electronics,40375
+1021,2024-01-21,Mobile,North,2804,12,0,Debit Card,Electronics,6327
+1022,2024-01-22,Camera,West,12409,2,6,Debit Card,Electronics,12693
+1023,2024-01-23,Mobile,North,36687,12,12,Credit Card,Electronics,44065
+1024,2024-01-24,Camera,North,34399,16,22,Cash,Electronics,39573
+1025,2024-01-25,Laptop,North,32146,13,15,Debit Card,Electronics,39972
+1026,2024-01-26,Mobile,North,14781,16,10,UPI,Electronics,20090
+1027,2024-01-27,Smart Watch,South,18887,13,2,Credit Card,Accessories,21752
+1028,2024-01-28,Headphones,West,43481,19,8,Credit Card,Accessories,45257
+1029,2024-01-29,Laptop,West,24528,14,6,Debit Card,Electronics,31090
+1030,2024-01-30,Headphones,North,14204,13,22,Credit Card,Accessories,14597
+1031,2024-01-31,Camera,West,10274,10,21,Credit Card,Electronics,14425
+1032,2024-02-01,Speaker,East,8692,7,2,UPI,Accessories,13775
+1033,2024-02-02,Laptop,East,8028,5,21,Cash,Electronics,16220
+1034,2024-02-03,Tablet,South,33959,17,0,Cash,Electronics,43635
+1035,2024-02-04,Headphones,South,47130,9,10,Credit Card,Accessories,54999
+1036,2024-02-05,Laptop,South,28222,6,12,Cash,Electronics,32191
+1037,2024-02-06,Mobile,East,19431,16,3,Credit Card,Electronics,28799
+1038,2024-02-07,Headphones,South,27862,6,9,Cash,Accessories,31758
+1039,2024-02-08,Camera,South,3183,6,25,Cash,Electronics,8676
+1040,2024-02-09,Headphones,North,25419,18,7,UPI,Accessories,34351
+1041,2024-02-10,Headphones,South,15956,1,27,Credit Card,Accessories,17562
+1042,2024-02-11,Speaker,East,7495,17,27,UPI,Accessories,15980
+1043,2024-02-12,Laptop,South,29454,17,16,Debit Card,Electronics,36767
+1044,2024-02-13,Mobile,South,6676,1,10,Cash,Electronics,7922
+1045,2024-02-14,Mobile,North,28263,11,4,Debit Card,Electronics,31100
+1046,2024-02-15,Mobile,North,39866,13,17,Credit Card,Electronics,45596
+1047,2024-02-16,Laptop,South,6485,1,3,Credit Card,Electronics,7930
+1048,2024-02-17,Tablet,South,37792,8,5,Credit Card,Electronics,39257
+1049,2024-02-18,Smart Watch,East,34095,6,23,Debit Card,Accessories,36677
+1050,2024-02-19,Headphones,West,10541,5,29,Debit Card,Accessories,20183
+1051,2024-02-20,Speaker,West,10913,5,6,Credit Card,Accessories,18088
+1052,2024-02-21,Headphones,South,30941,6,27,Credit Card,Accessories,39717
+1053,2024-02-22,Tablet,West,3704,13,11,Debit Card,Electronics,6003
+1054,2024-02-23,Smart Watch,West,593,18,2,Credit Card,Accessories,2863
+1055,2024-02-24,Tablet,West,48975,13,29,Cash,Electronics,51205
+1056,2024-02-25,Laptop,East,14213,7,28,Credit Card,Electronics,19535
+1057,2024-02-26,Laptop,East,35735,8,7,Cash,Electronics,35924
+1058,2024-02-27,Smart Watch,South,37046,17,19,UPI,Accessories,46088
+1059,2024-02-28,Camera,East,904,1,20,Debit Card,Electronics,4189
+1060,2024-02-29,Camera,West,5537,16,9,Cash,Electronics,13984
+1061,2024-03-01,Speaker,East,26285,11,23,Debit Card,Accessories,34406
+1062,2024-03-02,Laptop,North,46531,4,0,Debit Card,Electronics,48168
+1063,2024-03-03,Smart Watch,West,875,4,16,UPI,Accessories,3288
+1064,2024-03-04,Mobile,West,16536,17,17,Credit Card,Electronics,18509
+1065,2024-03-05,Smart Watch,South,11442,17,8,Cash,Accessories,16726
+1066,2024-03-06,Mobile,South,32760,10,19,Cash,Electronics,35155
+1067,2024-03-07,Tablet,South,17381,6,21,Cash,Electronics,23436
+1068,2024-03-08,Tablet,East,24257,17,26,UPI,Electronics,27934
+1069,2024-03-09,Laptop,South,10130,18,15,Credit Card,Electronics,18476
+1070,2024-03-10,Mobile,South,30561,10,16,Debit Card,Electronics,31977
+1071,2024-03-11,Mobile,South,31051,13,17,Debit Card,Electronics,39362
+1072,2024-03-12,Mobile,East,42198,16,10,Cash,Electronics,43305
+1073,2024-03-13,Mobile,North,5015,7,17,Debit Card,Electronics,8896
+1074,2024-03-14,Headphones,West,39997,15,3,UPI,Accessories,44917
+1075,2024-03-15,Speaker,South,3790,2,7,Cash,Accessories,10671
+1076,2024-03-16,Headphones,North,43435,5,9,Cash,Accessories,48824
+1077,2024-03-17,Speaker,West,34830,17,29,Cash,Accessories,35138
+1078,2024-03-18,Tablet,South,30218,5,3,Cash,Electronics,33022
+1079,2024-03-19,Headphones,South,25536,8,7,UPI,Accessories,27869
+1080,2024-03-20,Laptop,East,31939,15,16,Debit Card,Electronics,34365
+1081,2024-03-21,Speaker,North,28750,8,2,Credit Card,Accessories,30266
+1082,2024-03-22,Headphones,East,32218,3,4,Credit Card,Accessories,37244
+1083,2024-03-23,Camera,West,16580,17,29,Cash,Electronics,17873
+1084,2024-03-24,Smart Watch,North,47708,16,26,UPI,Accessories,56102
+1085,2024-03-25,Mobile,East,5236,16,4,Credit Card,Electronics,15156
+1086,2024-03-26,Tablet,North,3966,19,6,Credit Card,Electronics,6222
+1087,2024-03-27,Smart Watch,East,20927,12,0,Debit Card,Accessories,21934
+1088,2024-03-28,Headphones,North,5202,15,17,Cash,Accessories,10328
+1089,2024-03-29,Smart Watch,North,38906,8,23,Debit Card,Accessories,39097
+1090,2024-03-30,Speaker,West,41121,3,22,Debit Card,Accessories,43062
+1091,2024-03-31,Smart Watch,West,48873,18,21,Cash,Accessories,58612
+1092,2024-04-01,Smart Watch,West,6034,4,5,UPI,Accessories,7231
+1093,2024-04-02,Headphones,North,47107,8,23,Debit Card,Accessories,49087
+1094,2024-04-03,Smart Watch,North,47773,14,27,Credit Card,Accessories,50665
+1095,2024-04-04,Smart Watch,West,39578,17,19,Cash,Accessories,49119
+1096,2024-04-05,Smart Watch,South,46889,6,14,UPI,Accessories,51803
+1097,2024-04-06,Laptop,West,3487,5,27,UPI,Electronics,12807
+1098,2024-04-07,Speaker,East,21574,14,22,UPI,Accessories,23390
+1099,2024-04-08,Smart Watch,West,28539,6,8,Credit Card,Accessories,32550
+1100,2024-04-09,Headphones,North,3792,12,24,Debit Card,Accessories,11425
+1101,2024-04-10,Tablet,West,39069,9,29,Debit Card,Electronics,42502
+1102,2024-04-11,Camera,North,11600,1,28,Credit Card,Electronics,20443
+1103,2024-04-12,Camera,West,41794,18,2,Credit Card,Electronics,50421
+1104,2024-04-13,Camera,West,25817,6,26,UPI,Electronics,26579
+1105,2024-04-14,Laptop,South,26319,5,17,UPI,Electronics,35852
+1106,2024-04-15,Mobile,East,32490,2,28,Debit Card,Electronics,37601
+1107,2024-04-16,Camera,South,8792,6,15,Cash,Electronics,16890
+1108,2024-04-17,Mobile,North,10961,17,16,Debit Card,Electronics,20050
+1109,2024-04-18,Headphones,North,40944,7,8,Debit Card,Accessories,47287
+1110,2024-04-19,Laptop,West,25250,9,27,Debit Card,Electronics,29144
+1111,2024-04-20,Camera,North,25681,5,23,Debit Card,Electronics,33533
+1112,2024-04-21,Speaker,West,8294,11,12,Cash,Accessories,8649
+1113,2024-04-22,Laptop,North,20629,11,7,Credit Card,Electronics,28764
+1114,2024-04-23,Mobile,North,38144,4,12,Debit Card,Electronics,45014
+1115,2024-04-24,Tablet,South,20692,6,0,Credit Card,Electronics,27177
+1116,2024-04-25,Smart Watch,North,43229,10,20,Cash,Accessories,52856
+1117,2024-04-26,Tablet,East,42308,9,11,Credit Card,Electronics,52146
+1118,2024-04-27,Laptop,East,22460,18,11,Cash,Electronics,27960
+1119,2024-04-28,Camera,East,30183,9,29,Cash,Electronics,35754
+1120,2024-04-29,Headphones,North,2673,11,8,Debit Card,Accessories,4450
+1121,2024-04-30,Tablet,North,9854,2,0,Cash,Electronics,15024
+1122,2024-05-01,Tablet,East,21604,15,20,UPI,Electronics,25855
+1123,2024-05-02,Camera,North,7374,6,13,Credit Card,Electronics,13623
+1124,2024-05-03,Laptop,East,18063,17,28,Debit Card,Electronics,26762
+1125,2024-05-04,Camera,West,25772,4,13,UPI,Electronics,32058
+1126,2024-05-05,Mobile,East,24172,8,5,Credit Card,Electronics,30007
+1127,2024-05-06,Laptop,West,19380,2,15,UPI,Electronics,20861
+1128,2024-05-07,Tablet,West,3257,9,29,Debit Card,Electronics,13160
+1129,2024-05-08,Tablet,North,12620,1,7,Credit Card,Electronics,14629
+1130,2024-05-09,Headphones,South,24342,6,18,Credit Card,Accessories,31538
+1131,2024-05-10,Tablet,South,4547,16,4,Cash,Electronics,8895
+1132,2024-05-11,Headphones,South,18935,7,14,UPI,Accessories,22444
+1133,2024-05-12,Tablet,North,8345,16,12,UPI,Electronics,14555
+1134,2024-05-13,Mobile,North,44364,6,25,Credit Card,Electronics,47682
+1135,2024-05-14,Tablet,West,8328,10,23,UPI,Electronics,13893
+1136,2024-05-15,Speaker,West,25978,18,5,Credit Card,Accessories,27643
+1137,2024-05-16,Headphones,South,37136,17,16,Credit Card,Accessories,44697
+1138,2024-05-17,Speaker,West,21607,17,4,Cash,Accessories,24700
+1139,2024-05-18,Headphones,North,38266,12,9,Credit Card,Accessories,43654
+1140,2024-05-19,Headphones,West,5430,15,4,UPI,Accessories,10123
+1141,2024-05-20,Tablet,North,36954,6,16,Debit Card,Electronics,44445
+1142,2024-05-21,Speaker,South,25945,16,18,Cash,Accessories,30244
+1143,2024-05-22,Headphones,East,20335,14,5,Debit Card,Accessories,23774
+1144,2024-05-23,Smart Watch,East,20665,12,21,Credit Card,Accessories,29269
+1145,2024-05-24,Mobile,North,13921,12,14,Cash,Electronics,22202
+1146,2024-05-25,Tablet,East,42813,2,3,Cash,Electronics,50528
+1147,2024-05-26,Headphones,South,600,8,16,Credit Card,Accessories,6986
+1148,2024-05-27,Speaker,West,9537,17,0,UPI,Accessories,19141
+1149,2024-05-28,Mobile,West,6537,8,17,Credit Card,Electronics,12974
+1150,2024-05-29,Tablet,West,25747,16,25,Credit Card,Electronics,31088
+1151,2024-05-30,Mobile,South,25313,1,9,Credit Card,Electronics,25786
+1152,2024-05-31,Smart Watch,East,48871,5,18,Credit Card,Accessories,49804
+1153,2024-06-01,Tablet,South,47854,19,1,Credit Card,Electronics,54134
+1154,2024-06-02,Speaker,East,31612,3,16,UPI,Accessories,33785
+1155,2024-06-03,Headphones,West,42765,9,17,Cash,Accessories,49081
+1156,2024-06-04,Laptop,East,16905,11,12,UPI,Electronics,19973
+1157,2024-06-05,Headphones,South,23457,6,6,Credit Card,Accessories,30095
+1158,2024-06-06,Tablet,East,39370,7,28,Cash,Electronics,46133
+1159,2024-06-07,Headphones,West,25476,7,19,Cash,Accessories,26524
+1160,2024-06-08,Laptop,West,30349,5,4,Cash,Electronics,32953
+1161,2024-06-09,Laptop,North,3691,2,3,Debit Card,Electronics,9138
+1162,2024-06-10,Speaker,North,43161,5,6,UPI,Accessories,45518
+1163,2024-06-11,Laptop,East,41331,6,4,UPI,Electronics,42606
+1164,2024-06-12,Speaker,South,39808,6,18,UPI,Accessories,45657
+1165,2024-06-13,Headphones,West,3918,7,19,Credit Card,Accessories,5223
+1166,2024-06-14,Speaker,South,9278,4,6,UPI,Accessories,13998
+1167,2024-06-15,Tablet,East,32239,18,12,Debit Card,Electronics,37888
+1168,2024-06-16,Headphones,East,40514,16,3,Debit Card,Accessories,46165
+1169,2024-06-17,Laptop,South,42290,19,14,UPI,Electronics,51261
+1170,2024-06-18,Smart Watch,North,31419,10,29,Debit Card,Accessories,37298
+1171,2024-06-19,Laptop,East,20089,5,19,UPI,Electronics,21447
+1172,2024-06-20,Camera,West,49187,18,28,Debit Card,Electronics,51188
+1173,2024-06-21,Speaker,North,22174,3,24,Cash,Accessories,27316
+1174,2024-06-22,Laptop,East,6782,4,17,Cash,Electronics,9869
+1175,2024-06-23,Camera,North,1837,14,3,Credit Card,Electronics,2531
+1176,2024-06-24,Tablet,West,36815,12,29,Cash,Electronics,38401
+1177,2024-06-25,Headphones,East,14157,14,27,Credit Card,Accessories,14358
+1178,2024-06-26,Speaker,South,17271,5,3,Cash,Accessories,21651
+1179,2024-06-27,Tablet,East,5745,18,1,Debit Card,Electronics,12679
+1180,2024-06-28,Headphones,South,27842,7,21,Credit Card,Accessories,28928
+1181,2024-06-29,Camera,North,4422,16,19,Debit Card,Electronics,13237
+1182,2024-06-30,Laptop,South,1721,3,22,Debit Card,Electronics,4489
+1183,2024-07-01,Laptop,South,47278,11,27,Credit Card,Electronics,50589
+1184,2024-07-02,Laptop,East,2424,18,4,Cash,Electronics,9088
+1185,2024-07-03,Headphones,East,9401,6,24,Cash,Accessories,13467
+1186,2024-07-04,Laptop,West,41907,5,21,Debit Card,Electronics,45256
+1187,2024-07-05,Tablet,North,9356,5,7,UPI,Electronics,13500
+1188,2024-07-06,Tablet,South,20599,16,10,UPI,Electronics,26796
+1189,2024-07-07,Laptop,North,29497,3,10,Credit Card,Electronics,34940
+1190,2024-07-08,Smart Watch,West,9116,12,29,Debit Card,Accessories,13258
+1191,2024-07-09,Headphones,North,37528,3,17,Credit Card,Accessories,43564
+1192,2024-07-10,Smart Watch,North,42661,2,29,Credit Card,Accessories,47443
+1193,2024-07-11,Camera,East,4011,15,29,Cash,Electronics,9777
+1194,2024-07-12,Speaker,North,11404,17,26,Cash,Accessories,15036
+1195,2024-07-13,Laptop,West,1173,12,24,Debit Card,Electronics,4074
+1196,2024-07-14,Smart Watch,South,35206,2,18,UPI,Accessories,42769
+1197,2024-07-15,Headphones,North,46018,2,16,Cash,Accessories,55856
+1198,2024-07-16,Camera,West,25829,14,0,Credit Card,Electronics,34891
+1199,2024-07-17,Headphones,East,7803,7,4,UPI,Accessories,17496
+1200,2024-07-18,Smart Watch,South,29919,14,2,Cash,Accessories,35122
+1201,2024-07-19,Speaker,West,32232,7,27,Credit Card,Accessories,32407
+1202,2024-07-20,Camera,North,44147,17,13,Cash,Electronics,46213
+1203,2024-07-21,Mobile,South,32149,4,1,Cash,Electronics,35372
+1204,2024-07-22,Camera,East,41797,15,27,Cash,Electronics,48541
+1205,2024-07-23,Headphones,North,28672,3,2,Credit Card,Accessories,32862
+1206,2024-07-24,Laptop,North,43298,6,2,Credit Card,Electronics,47113
+1207,2024-07-25,Laptop,North,29460,8,19,Cash,Electronics,31880
+1208,2024-07-26,Laptop,East,41238,16,20,Credit Card,Electronics,49287
+1209,2024-07-27,Camera,South,49767,15,26,Cash,Electronics,53745
+1210,2024-07-28,Camera,West,6219,4,12,Debit Card,Electronics,10675
+1211,2024-07-29,Speaker,North,27760,8,7,UPI,Accessories,36967
+1212,2024-07-30,Mobile,North,29581,8,21,Credit Card,Electronics,34370
+1213,2024-07-31,Laptop,North,28322,7,13,Cash,Electronics,31638
+1214,2024-08-01,Smart Watch,North,11238,18,17,Cash,Accessories,13768
+1215,2024-08-02,Mobile,South,32808,12,26,Debit Card,Electronics,41764
+1216,2024-08-03,Speaker,West,13410,4,19,Cash,Accessories,22993
+1217,2024-08-04,Camera,East,38964,14,12,UPI,Electronics,47406
+1218,2024-08-05,Camera,East,3904,5,17,Credit Card,Electronics,7648
+1219,2024-08-06,Headphones,South,11325,7,0,Debit Card,Accessories,20860
+1220,2024-08-07,Mobile,North,37510,12,1,Cash,Electronics,42348
+1221,2024-08-08,Laptop,South,35959,15,4,Cash,Electronics,41059
+1222,2024-08-09,Laptop,South,42532,19,10,Cash,Electronics,47824
+1223,2024-08-10,Smart Watch,South,28224,13,10,Debit Card,Accessories,34762
+1224,2024-08-11,Headphones,West,6937,4,0,Credit Card,Accessories,8625
+1225,2024-08-12,Headphones,West,12904,6,28,UPI,Accessories,15396
+1226,2024-08-13,Mobile,South,42977,8,26,UPI,Electronics,45540
+1227,2024-08-14,Speaker,South,10276,15,2,Cash,Accessories,19323
+1228,2024-08-15,Camera,West,39521,12,28,Cash,Electronics,43355
+1229,2024-08-16,Camera,South,10694,10,1,Credit Card,Electronics,20308
+1230,2024-08-17,Laptop,West,10919,12,13,Cash,Electronics,17350
+1231,2024-08-18,Laptop,West,44069,17,19,UPI,Electronics,44479
+1232,2024-08-19,Mobile,East,44603,8,15,Credit Card,Electronics,50792
+1233,2024-08-20,Tablet,East,49486,2,17,Debit Card,Electronics,55499
+1234,2024-08-21,Laptop,West,44965,19,4,Debit Card,Electronics,51010
+1235,2024-08-22,Speaker,South,20962,1,7,Credit Card,Accessories,28427
+1236,2024-08-23,Headphones,South,38673,10,21,Cash,Accessories,45262
+1237,2024-08-24,Speaker,South,8766,9,6,UPI,Accessories,9167
+1238,2024-08-25,Camera,East,32840,19,9,Credit Card,Electronics,34279
+1239,2024-08-26,Mobile,North,23518,12,15,Credit Card,Electronics,25582
+1240,2024-08-27,Mobile,West,44853,18,18,Cash,Electronics,46131
+1241,2024-08-28,Speaker,North,39275,16,29,UPI,Accessories,43079
+1242,2024-08-29,Smart Watch,North,4104,4,21,UPI,Accessories,6881
+1243,2024-08-30,Laptop,South,3780,11,28,Debit Card,Electronics,8609
+1244,2024-08-31,Camera,North,5662,15,10,Debit Card,Electronics,14370
+1245,2024-09-01,Laptop,South,38886,16,18,Credit Card,Electronics,44760
+1246,2024-09-02,Headphones,North,49680,2,2,UPI,Accessories,53179
+1247,2024-09-03,Tablet,West,34702,13,29,Cash,Electronics,36527
+1248,2024-09-04,Headphones,East,36171,12,17,Cash,Accessories,36784
+1249,2024-09-05,Tablet,East,36520,8,3,Credit Card,Electronics,40194
+1250,2024-09-06,Smart Watch,South,6948,12,24,Credit Card,Accessories,14596
+1251,2024-09-07,Speaker,North,47542,14,19,UPI,Accessories,50055
+1252,2024-09-08,Headphones,North,26714,3,16,Cash,Accessories,34153
+1253,2024-09-09,Speaker,North,25853,2,23,Debit Card,Accessories,28475
+1254,2024-09-10,Speaker,North,7926,17,12,Debit Card,Accessories,17257
+1255,2024-09-11,Camera,North,12136,2,3,Debit Card,Electronics,20240
+1256,2024-09-12,Camera,West,30941,17,13,UPI,Electronics,32267
+1257,2024-09-13,Headphones,East,46413,2,24,UPI,Accessories,52742
+1258,2024-09-14,Laptop,South,46960,2,2,Credit Card,Electronics,47166
+1259,2024-09-15,Headphones,North,25961,13,20,Cash,Accessories,33720
+1260,2024-09-16,Laptop,East,1112,7,3,Debit Card,Electronics,5564
+1261,2024-09-17,Smart Watch,West,4686,9,17,Cash,Accessories,14595
+1262,2024-09-18,Tablet,West,26168,9,12,UPI,Electronics,29526
+1263,2024-09-19,Speaker,West,43006,14,6,Cash,Accessories,48445
+1264,2024-09-20,Headphones,West,20992,11,10,Debit Card,Accessories,26138
+1265,2024-09-21,Camera,North,43733,19,10,Cash,Electronics,52456
+1266,2024-09-22,Camera,East,27545,1,5,Debit Card,Electronics,36627
+1267,2024-09-23,Smart Watch,South,21147,5,10,UPI,Accessories,24643
+1268,2024-09-24,Laptop,North,9620,1,8,Credit Card,Electronics,13682
+1269,2024-09-25,Tablet,West,44821,6,15,Debit Card,Electronics,45751
+1270,2024-09-26,Headphones,West,9614,16,27,Credit Card,Accessories,13590
+1271,2024-09-27,Headphones,West,599,16,4,Debit Card,Accessories,9612
+1272,2024-09-28,Mobile,West,2854,13,19,Credit Card,Electronics,11344
+1273,2024-09-29,Camera,North,46290,14,22,UPI,Electronics,54844
+1274,2024-09-30,Headphones,East,2108,11,5,Cash,Accessories,5712
+1275,2024-10-01,Speaker,South,30605,10,3,Debit Card,Accessories,38413
+1276,2024-10-02,Smart Watch,East,25996,17,7,Debit Card,Accessories,30269
+1277,2024-10-03,Camera,East,8219,7,24,Debit Card,Electronics,10760
+1278,2024-10-04,Camera,South,11998,4,24,UPI,Electronics,12567
+1279,2024-10-05,Headphones,West,14447,17,15,Debit Card,Accessories,21707
+1280,2024-10-06,Headphones,West,49936,1,15,UPI,Accessories,51224
+1281,2024-10-07,Mobile,North,30860,2,10,Credit Card,Electronics,39436
+1282,2024-10-08,Mobile,North,12422,19,19,Cash,Electronics,18142
+1283,2024-10-09,Mobile,East,47776,1,13,Credit Card,Electronics,48846
+1284,2024-10-10,Headphones,South,49351,12,7,Cash,Accessories,59181
+1285,2024-10-11,Speaker,South,44330,19,24,Cash,Accessories,46899
+1286,2024-10-12,Tablet,North,16884,19,5,Credit Card,Electronics,24095
+1287,2024-10-13,Tablet,West,39119,16,7,Debit Card,Electronics,46474
+1288,2024-10-14,Smart Watch,North,47447,16,18,Debit Card,Accessories,49305
+1289,2024-10-15,Headphones,East,43949,8,7,Credit Card,Accessories,48098
+1290,2024-10-16,Mobile,North,2598,13,28,UPI,Electronics,12429
+1291,2024-10-17,Tablet,West,47846,14,24,Cash,Electronics,48057
+1292,2024-10-18,Headphones,South,38234,19,0,Cash,Accessories,45326
+1293,2024-10-19,Camera,East,2568,15,12,Cash,Electronics,4447
+1294,2024-10-20,Camera,West,7327,15,7,Cash,Electronics,12117
+1295,2024-10-21,Camera,East,13418,8,20,Cash,Electronics,18432
+1296,2024-10-22,Mobile,South,38872,13,8,Debit Card,Electronics,40953
+1297,2024-10-23,Smart Watch,North,23393,12,15,UPI,Accessories,26031
+1298,2024-10-24,Tablet,North,12893,13,20,Cash,Electronics,14820
+1299,2024-10-25,Tablet,South,41142,16,4,UPI,Electronics,49743
+1300,2024-10-26,Laptop,North,24704,12,10,Credit Card,Electronics,28245
